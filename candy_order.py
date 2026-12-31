@@ -84,3 +84,5 @@ if club == "y" and price_2 >= 200:
 
 print(f"delivery cost: {del_cost} ils")
 print(f"total price: {total_price} ils")
+if ind_pack > 0:
+    print(warning)
