@@ -1,13 +1,12 @@
 # recieve perlins order
-amount = int(input("please enter the amount of perlins you would like to order: ") )
-
+amount = int(input(" ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n please enter the amount of perlins you would like to order: ") )
 
 if amount <1:
     exit("erorr: the amount must be bigger than 0")
 if amount >10000:
     exit("erorr: the amount is to big: please contact costumer service")    
 
-club = input("do you have club membership? y/n: ")
+club = input("\ndo you have club membership? y/n: ")
 express = input("do you want an express delivery? y/n: ")
 print(" ")
 
@@ -89,5 +88,8 @@ if club == "y" and price_2 >= 200:
 
 print(f"delivery cost: {del_cost} ils \n")
 print(f"total price: {total_price} ils \n")
+
 if ind_pack > 0:
     print(warning)
+
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")    
