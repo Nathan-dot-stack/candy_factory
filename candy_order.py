@@ -2,6 +2,7 @@
 amount = int(input("please enter the amount of perlins you would like to order: ") )
 club = input("do you have club membership? y/n: ")
 express = input("do you want an express delivery? y/n: ")
+print(" ")
 
 if amount <1:
     exit("erorr: the amount must be bigger than 0")
@@ -47,12 +48,13 @@ else:
 
 if express == "n":
     del_cost = 25
+    if price_3 >= 300:
+        del_cost = 0
 elif express == "y":
     if vehicle == "van":
         del_cost = 90 
     else:
         del_cost = 50
-
 
 total_price = price_3 + del_cost
 
@@ -70,11 +72,11 @@ if small_pack > 0:
 if ind_pack > 0:
     print(f"individual perlins: {ind_pack}")    
 
-print(f"delivery details: \nweight: {weight_kg} kg, {weight_g} g \nvehicle: {vehicle} ")
+print(f"\ndelivery details: \nweight: {weight_kg} kg, {weight_g} g \nvehicle: {vehicle} ")
 if express == "y":
     print("express delivery")
 
-print(f"price: {price_1} ils")
+print(f"\nprice: {price_1} ils \n")
 
 if huge_pack > 3:
     print(f"big order discount: {price_1 - price_2} ils")
@@ -82,7 +84,7 @@ if huge_pack > 3:
 if club == "y" and price_2 >= 200:
     print(f"club membershup discount: 15 ils")
 
-print(f"delivery cost: {del_cost} ils")
-print(f"total price: {total_price} ils")
+print(f"delivery cost: {del_cost} ils \n")
+print(f"total price: {total_price} ils \n")
 if ind_pack > 0:
     print(warning)
